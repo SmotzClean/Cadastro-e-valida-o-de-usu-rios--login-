@@ -23,7 +23,7 @@ echo "<br>";
 echo "<br>";
 
 echo "====Caso 3: Tentativa de login com senha errada==== <br> ";
-echo $system->Login("joao@email.com", "&rrada123");
+echo $system->Login("joao@email.com", "p@monha123");
 
 echo "<br>";
 
@@ -33,4 +33,5 @@ echo $system->ResetPassword("maria@email.com", "NovaSenha1@");
 echo "<br>";
 
 echo "====Caso 5: Cadastro de usuário com e-mail duplicado==== <br> ";
-echo $system->Register("Maria Oliveira 2", "maria@email.com", "SenhaDiferente1!");
+echo $system->Register("Maria Oliveira 2", "maria@email.com", "Pindamonhangaba34!");
+
