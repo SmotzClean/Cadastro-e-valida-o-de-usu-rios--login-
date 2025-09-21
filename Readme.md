@@ -53,7 +53,7 @@ O sistema foi testado com os seguintes cenários:
 
 - **Entrada:**  
   Email: `joao@email.com`  
-  Senha: `&rrada123`
+  Senha: `p@monha123`
 - **Resultado esperado:**  
   Mensagem de erro → “Credenciais inválidas!”
 
@@ -70,7 +70,7 @@ O sistema foi testado com os seguintes cenários:
 - **Entrada:**  
   Nome: `Maria Oliveira 2`  
   Email: `maria@email.com`  
-  Senha: `SenhaDiferente1!`
+  Senha: `Pindamonhangaba34!`
 - **Resultado esperado:**  
   Mensagem de erro → “E-mail já está em uso!”
 
@@ -81,4 +81,5 @@ O sistema foi testado com os seguintes cenários:
 - Todas as senhas são armazenadas de forma **criptografada** utilizando `password_hash`.
 - O sistema utiliza apenas arrays para armazenar os usuários em memória (não há banco de dados).
 - É recomendado rodar o projeto em um ambiente local com PHP 7.4 ou superior.
+
 
